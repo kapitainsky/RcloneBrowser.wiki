@@ -1,6 +1,6 @@
 # Release Signatures
 
-The PGP key for dariuszb@me.com (31DB6AEE3AC28075) can be used to verify the signatures of official binary releases. You can also use this key to communicate with me securely.
+The PGP key for dariuszb@me.com (31DB6AEE3AC28075) can be used to verify hashes of official binary releases. You can also use this key to communicate with me securely.
 
 Full key fingerprint: 5173 1FD9 E29C BEC2 8506  8F02 31DB 6AEE 3AC2 8075
 
