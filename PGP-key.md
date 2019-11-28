@@ -223,22 +223,17 @@ Import my key:
      gpg: Total number processed: 1
      gpg:               imported: 1
 
-Download binary you want to verify together with corresponding signature file
+Download file you want to verify:
 
-     wget https://github.com/kapitainsky/RcloneBrowser/releases/download/1.5/rclone-browser-1.5.-macOS.zip
-     wget https://github.com/kapitainsky/RcloneBrowser/releases/download/1.5/rclone-browser-1.5.-macOS.zip.sig
+     wget https://github.com/kapitainsky/RcloneBrowser/releases/download/1.7.0/sha512sum.txt.asc
 
-And run verification. Binary should be signed with my key.
+And run verification.
 
-     $ gpg --verify  rclone-browser-1.5.-macOS.zip.sig
-     gpg: assuming signed data in 'rclone-browser-1.5.-macOS.zip'
-     gpg: Signature made Wed 25 Sep 07:41:18 2019 BST
+     $ gpg --verify sha512sum.txt.asc
+     gpg: Signature made Wed Nov 27 17:28:46 2019 GMT
      gpg:                using RSA key 51731FD9E29CBEC285068F0231DB6AEE3AC28075
-     gpg: Good signature from "Dariusz Bogdanski <dariuszb@me.com>" [unknown]
-     gpg:                 aka "Dariusz Bogdanski <dbogdans@yahoo.com>" [unknown]
-     gpg: WARNING: This key is not certified with a trusted signature!
-     gpg:          There is no indication that the signature belongs to the owner.
-     Primary key fingerprint: 5173 1FD9 E29C BEC2 8506  8F02 31DB 6AEE 3AC2 8075
+     gpg: Good signature from "Dariusz Bogdanski <dariuszb@me.com>" [ultimate]
+     gpg:                 aka "Dariusz Bogdanski <dbogdans@yahoo.com>" [ultimate]
 
 
 If you feel lost I suggest you start reading about public crypto. This is very good start [A Deep Dive on End-to-End Encryption: How Do Public Key Encryption Systems Work?](https://ssd.eff.org/en/module/deep-dive-end-end-encryption-how-do-public-key-encryption-systems-work)
